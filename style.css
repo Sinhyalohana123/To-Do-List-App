@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+  background: linear-gradient(135deg, #5b0a91, #c2185b, #ff3d00);
+    padding: 10px;
+}
+
+.todo-app{
+    width: 100%;
+    max-width: 540px;
+    background: #fff;
+    margin: 100px auto 20px;
+    padding: 40px 30px 50px;
+    border-radius: 12px;
+}
+
+.todo-app h2{
+    color: #002765;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.todo-app h2 img{
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button{
+    border: none;
+    outline: none;
+    padding: 16px 40px;
+    background: #ff5945;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 40px;
+    transition: .3s;
+}
+
+button:hover{
+    background: #e64936;
+}
+
+ul li{
+    list-style: none;
+    font-size: 17px;
+    padding: 12px 8px 12px 45px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+
+
+ul li::before{
+    content: "\f111";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 400;
+    position: absolute;
+    left: 10px;
+    top: 13px;
+    font-size: 20px;
+    color: #555;
+}
+
+
+
+ul li.checked{
+    color: #777;
+    text-decoration: line-through;
+}
+
+ul li.checked::before{
+    content: "\f058";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: #ff5945;
+}
+
+
+
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+ul li span:hover{
+    background: #edeef0;
+}
+
+
+
+
+.clear-btn:hover{
+    background: #001b4d;
+}
+
+/* Responsive */
+
+@media (max-width:600px){
+
+    .todo-app{
+        margin: 40px auto;
+        padding: 30px 20px;
+    }
+
+    .row{
+        flex-direction: column;
+        background: transparent;
+        gap: 15px;
+        padding-left: 0;
+    }
+
+    input{
+        width: 100%;
+        background: #edeef0;
+        padding: 15px;
+        border-radius: 30px;
+    }
+
+    button{
+        width: 100%;
+    }
+}
